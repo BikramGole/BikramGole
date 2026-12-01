@@ -240,11 +240,11 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### ⭐ Recent Stars
 
+- [BikramGole/Alyabrowser](https://github.com/BikramGole/Alyabrowser) - 
 - [BikramGole/Abyssocial](https://github.com/BikramGole/Abyssocial) - 
 - [BikramGole/Syncara](https://github.com/BikramGole/Syncara) - Carry your playlists everywhere, even when offline
 - [BikramGole/sagarshahi865.github.io](https://github.com/BikramGole/sagarshahi865.github.io) - 
 - [BikramGole/zenX](https://github.com/BikramGole/zenX) - A multiplayer gaming platform for private friend matches across skill-based and casual games.
-- [BikramGole/rice](https://github.com/BikramGole/rice) - 
 
 ---
 
