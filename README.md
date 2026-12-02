@@ -240,11 +240,11 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### ⭐ Recent Stars
 
-- [BikramGole/Alyabrowser](https://github.com/BikramGole/Alyabrowser) - 
-- [BikramGole/Abyssocial](https://github.com/BikramGole/Abyssocial) - 
-- [BikramGole/Syncara](https://github.com/BikramGole/Syncara) - Carry your playlists everywhere, even when offline
-- [BikramGole/sagarshahi865.github.io](https://github.com/BikramGole/sagarshahi865.github.io) - 
-- [BikramGole/zenX](https://github.com/BikramGole/zenX) - A multiplayer gaming platform for private friend matches across skill-based and casual games.
+- [SuenoOcho/Insight8x8](https://github.com/SuenoOcho/Insight8x8) - Insight8x8 turns your Chess.com games into useful chess lessons. Enter your username to analyze public games with Stockfish and AI. Understand mistakes, discover missed tactics, explore better moves, and receive personalized feedback in plain language. Learn not just what went wrong, but why—and how to improve your game, one move at a time, always.
+- [Dweep4269/sideraven](https://github.com/Dweep4269/sideraven) - Iceraven fork with a Zen Browser- inspired vertical tab sidebar for Android tablets (not affiliated with Zen Browser or Mozilla)
+- [directus/directus](https://github.com/directus/directus) - The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth &amp; more.
+- [kulraj025/helping-station-deu](https://github.com/kulraj025/helping-station-deu) - Student volunteer &amp; verifiable lucky-draw platform at Dong-Eui University. Next.js 15 · Prisma · Postgres
+- [ashwinsunar/lustro-watch](https://github.com/ashwinsunar/lustro-watch) - Lustro Watch
 
 ---
 
