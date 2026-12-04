@@ -234,7 +234,7 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 - [Add localhost web version of Insight8x8](https://github.com/SuenoOcho/Insight8x8/pull/1) on [SuenoOcho/Insight8x8](https://github.com/SuenoOcho/Insight8x8)
 - [Fix simulator icon ratios and status bar visibility](https://github.com/BikramGole/android17/pull/1) on [BikramGole/android17](https://github.com/BikramGole/android17)
-- [docs: update README with hosted site status warning](https://github.com/Rockyffgod/OJT/pull/1) on [Rockyffgod/OJT](https://github.com/Rockyffgod/OJT)
+- [docs: update README with hosted site status warning](https://github.com/roshanwastaken/OJT/pull/1) on [roshanwastaken/OJT](https://github.com/roshanwastaken/OJT)
 - [Swap demo/walkthrough sections in README](https://github.com/BikramGole/KinaHub/pull/72) on [BikramGole/KinaHub](https://github.com/BikramGole/KinaHub)
 - [fix: use dynamic PROJECT_SLUG in sentry-event-checker](https://github.com/BikramGole/KinaHub/pull/71) on [BikramGole/KinaHub](https://github.com/BikramGole/KinaHub)
 
