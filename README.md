@@ -224,11 +224,11 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### 🌱 My latest projects
 
-- [BikramGole/sagarshahi865.github.io](https://github.com/BikramGole/sagarshahi865.github.io) - 
 - [BikramGole/RepoPulse](https://github.com/BikramGole/RepoPulse) - GitHub leaderboard and developer analytics dashboard for classmates and peer networks, powered by real-time GitHub GraphQL data.
 - [BikramGole/snapcode](https://github.com/BikramGole/snapcode) - Repository snapcode from GitLab
 - [BikramGole/annote](https://github.com/BikramGole/annote) - Repository from GitLab: DevXtechnic/annote
 - [BikramGole/work-ios](https://github.com/BikramGole/work-ios) - 
+- [BikramGole/android17](https://github.com/BikramGole/android17) - I built an immersive, cinematic showcase for Android 17 &#34;Cinnamon Bun&#34; (API 37) — a premium marketing site paired with a fully functional Android simulator in the browser.
 
 ### 🔨 My recent Pull Requests
 
@@ -240,11 +240,11 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### ⭐ Recent Stars
 
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) - Master programming by recreating your favorite technologies from scratch.
+- [bendlang/bend](https://github.com/bendlang/bend) - Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
-- [SuenoOcho/Insight8x8](https://github.com/SuenoOcho/Insight8x8) - Insight8x8 turns your Chess.com games into useful chess lessons. Enter your username to analyze public games with Stockfish and AI. Understand mistakes, discover missed tactics, explore better moves, and receive personalized feedback in plain language. Learn not just what went wrong, but why—and how to improve your game, one move at a time, always.
 - [Dweep4269/sideraven](https://github.com/Dweep4269/sideraven) - Iceraven fork with a Zen Browser- inspired vertical tab sidebar for Android tablets (not affiliated with Zen Browser or Mozilla)
 - [directus/directus](https://github.com/directus/directus) - The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth &amp; more.
-- [kulraj025/helping-station-deu](https://github.com/kulraj025/helping-station-deu) - Student volunteer &amp; verifiable lucky-draw platform at Dong-Eui University. Next.js 15 · Prisma · Postgres
 
 ---
 
