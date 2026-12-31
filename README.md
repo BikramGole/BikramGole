@@ -216,11 +216,11 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### 👷 Check out what I'm currently working on
 
+- [BikramGole/jillabbhai](https://github.com/BikramGole/jillabbhai) - Jillab.com.np
+- [BikramGole/binodlivestock](https://github.com/BikramGole/binodlivestock) - 
 - [BikramGole/Bikram](https://github.com/BikramGole/Bikram) - Dive into my personal website, &#34;The Aura,&#34; a unique blend of AI insights, Linux adventures, and coding explorations. Expect interactive features, dynamic themes, and a dash of controlled chaos in this space-themed digital realm. A true reflection of my hacker spirit! 🚀🎨👾
 - [BikramGole/wallpapers](https://github.com/BikramGole/wallpapers) - A personal, curated wallpaper collection.
 - [BikramGole/RepoPulse](https://github.com/BikramGole/RepoPulse) - GitHub leaderboard and developer analytics dashboard for classmates and peer networks, powered by real-time GitHub GraphQL data.
-- [BikramGole/SuperCode](https://github.com/BikramGole/SuperCode) - 
-- [BikramGole/Alyabrowser](https://github.com/BikramGole/Alyabrowser) - 
 
 ### 🌱 My latest projects
 
