@@ -216,11 +216,11 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### 👷 Check out what I'm currently working on
 
-- [BikramGole/SuperCode](https://github.com/BikramGole/SuperCode) - 
+- [BikramGole/KinaHub](https://github.com/BikramGole/KinaHub) - AI-powered local e-commerce &amp; CRM platform connecting sellers and customers with smart recommendations and delivery optimization.
 - [BikramGole/Bikram](https://github.com/BikramGole/Bikram) - Dive into my personal website, &#34;The Aura,&#34; a unique blend of AI insights, Linux adventures, and coding explorations. Expect interactive features, dynamic themes, and a dash of controlled chaos in this space-themed digital realm. A true reflection of my hacker spirit! 🚀🎨👾
-- [BikramGole/RepoPulse](https://github.com/BikramGole/RepoPulse) - GitHub leaderboard and developer analytics dashboard for classmates and peer networks, powered by real-time GitHub GraphQL data.
-- [BikramGole/work-ios](https://github.com/BikramGole/work-ios) - 
-- [BikramGole/snapcode](https://github.com/BikramGole/snapcode) - Repository snapcode from GitLab
+- [BikramGole/hyprland-cava-underlay](https://github.com/BikramGole/hyprland-cava-underlay) - A Hyprland setup that embeds Cava as a transparent, audio-reactive underlay behind windows—because having music bars behind everything is cooler than being productive.
+- [BikramGole/wallpapers](https://github.com/BikramGole/wallpapers) - A personal, curated wallpaper collection.
+- [BikramGole/ojt10-2](https://github.com/BikramGole/ojt10-2) - 
 
 ### 🌱 My latest projects
 
@@ -240,11 +240,11 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### ⭐ Recent Stars
 
-- [Wosmos/MetroRunner](https://github.com/Wosmos/MetroRunner) - subway surfer inspired web based game
-- [Varun00i/Subway-Surfers-Clone](https://github.com/Varun00i/Subway-Surfers-Clone) - Game
-- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) - Master programming by recreating your favorite technologies from scratch.
-- [bendlang/bend](https://github.com/bendlang/bend) - Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh
-- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
+- [BikramGole/Cineva](https://github.com/BikramGole/Cineva) - Bilingual Django entertainment discovery and cinema-ticket MVP for English and Nepali audiences.
+- [BikramGole/Karmic](https://github.com/BikramGole/Karmic) - 
+- [BikramGole/Scripts](https://github.com/BikramGole/Scripts) - 
+- [BikramGole/RepCue](https://github.com/BikramGole/RepCue) - 
+- [BikramGole/classmate](https://github.com/BikramGole/classmate) - Classmate photos
 
 ---
 
