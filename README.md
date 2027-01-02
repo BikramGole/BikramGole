@@ -216,19 +216,19 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### 👷 Check out what I'm currently working on
 
-- [BikramGole/KinaHub](https://github.com/BikramGole/KinaHub) - AI-powered local e-commerce &amp; CRM platform connecting sellers and customers with smart recommendations and delivery optimization.
-- [BikramGole/Bikram](https://github.com/BikramGole/Bikram) - Dive into my personal website, &#34;The Aura,&#34; a unique blend of AI insights, Linux adventures, and coding explorations. Expect interactive features, dynamic themes, and a dash of controlled chaos in this space-themed digital realm. A true reflection of my hacker spirit! 🚀🎨👾
-- [BikramGole/hyprland-cava-underlay](https://github.com/BikramGole/hyprland-cava-underlay) - A Hyprland setup that embeds Cava as a transparent, audio-reactive underlay behind windows—because having music bars behind everything is cooler than being productive.
-- [BikramGole/wallpapers](https://github.com/BikramGole/wallpapers) - A personal, curated wallpaper collection.
-- [BikramGole/ojt10-2](https://github.com/BikramGole/ojt10-2) - 
+- [BikramGole/E-Commerce](https://github.com/BikramGole/E-Commerce) - Django e-commerce project with product listings, cart, checkout, user authentication, and order management.
+- [BikramGole/Bikram](https://github.com/BikramGole/Bikram) - Personal website of Bikram Gole — an interactive Cosmic Drift portfolio exploring AI, Linux, code, and creative experiments.
+- [BikramGole/control-center](https://github.com/BikramGole/control-center) - College presentation and companion scripts covering QEMU/KVM virtualization, Windows Control Panel, and GNOME Settings.
+- [BikramGole/wallpapers](https://github.com/BikramGole/wallpapers) - Curated collection of minimal, distraction-free wallpapers for Hyprland and tiling window managers.
+- [BikramGole/ojt10-2](https://github.com/BikramGole/ojt10-2) - Introductory Django coursework project with a home app and SQLite database.
 
 ### 🌱 My latest projects
 
-- [BikramGole/Alyabrowser](https://github.com/BikramGole/Alyabrowser) - 
-- [BikramGole/rice](https://github.com/BikramGole/rice) - 
+- [BikramGole/Alyabrowser](https://github.com/BikramGole/Alyabrowser) - AI-powered, voice-controlled Android browser built on GeckoView for tablets, foldables, Chromebooks, and desktop-class displays.
+- [BikramGole/rice](https://github.com/BikramGole/rice) - Personal Hyprland desktop environment and status bar configuration built with Quickshell.
 - [BikramGole/RepoPulse](https://github.com/BikramGole/RepoPulse) - GitHub leaderboard and developer analytics dashboard for classmates and peer networks, powered by real-time GitHub GraphQL data.
-- [BikramGole/snapcode](https://github.com/BikramGole/snapcode) - Repository snapcode from GitLab
-- [BikramGole/annote](https://github.com/BikramGole/annote) - Repository from GitLab: DevXtechnic/annote
+- [BikramGole/snapcode](https://github.com/BikramGole/snapcode) - Firefox and Chrome extension that captures any web element as Markdown, HTML/CSS, selectors, and a cropped screenshot.
+- [BikramGole/annote](https://github.com/BikramGole/annote) - Mirror of the DevXtechnic/annote GitLab repository.
 
 ### 🔨 My recent Pull Requests
 
@@ -241,10 +241,10 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 ### ⭐ Recent Stars
 
 - [BikramGole/Cineva](https://github.com/BikramGole/Cineva) - Bilingual Django entertainment discovery and cinema-ticket MVP for English and Nepali audiences.
-- [BikramGole/Karmic](https://github.com/BikramGole/Karmic) - 
-- [BikramGole/Scripts](https://github.com/BikramGole/Scripts) - 
-- [BikramGole/RepCue](https://github.com/BikramGole/RepCue) - 
-- [BikramGole/classmate](https://github.com/BikramGole/classmate) - Classmate photos
+- [BikramGole/Karmic](https://github.com/BikramGole/Karmic) - Private project repository for Karmic.
+- [BikramGole/Scripts](https://github.com/BikramGole/Scripts) - Personal Arch Linux utility scripts for audio, display, phone sync, media, and system automation.
+- [BikramGole/RepCue](https://github.com/BikramGole/RepCue) - Automatic timer-driven workout coach with spoken rep counting, built with React and TypeScript.
+- [BikramGole/classmate](https://github.com/BikramGole/classmate) - Private reference collection of classmate photos and a tier list.
 
 ---
 
