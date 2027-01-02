@@ -29,10 +29,19 @@ I build small, fast, and understandable systems — from a Linux system compiled
 
 ## Selected work
 
-<img src="./assets/showcase.svg" width="100%" alt="Featured projects: KinaHub, Android 17 Cinnamon Bun, and BikramGole" />
+<img src="./assets/showcase.svg" width="100%" alt="Featured projects: BikramGole, KinaHub, and Android 17 Cinnamon Bun" />
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### <img src="./assets/logos/bikramgole.png" width="19" height="28" alt="BikramGole favicon" /> [BikramGole](https://github.com/BikramGole/Bikram)
+
+My personal website — a space-themed digital realm with a dynamic theme engine, an interactive mini terminal, and a persona quiz. A true reflection of my hacker spirit.
+
+`Vanilla JS` `CSS` `HTML` `Sitemap` `CI`
+
+</td>
 <td width="50%" valign="top">
 
 ### <img src="./assets/logos/kinahub.png" width="28" height="28" alt="KinaHub logo" /> [KinaHub](https://github.com/BikramGole/KinaHub)
@@ -42,6 +51,8 @@ AI-powered local e-commerce and CRM platform connecting sellers and customers wi
 `React 19` `TypeScript` `Django REST` `PostgreSQL` `OpenRouter`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### <img src="./assets/logos/android17.svg" width="28" height="28" alt="Android 17 logo" /> [Android 17](https://github.com/BikramGole/andriod17)
@@ -49,17 +60,6 @@ AI-powered local e-commerce and CRM platform connecting sellers and customers wi
 Cinematic interactive showcase for Android 17 "Cinnamon Bun" (API 37) — a marketing site with particle effects, a full-featured Android simulator, and a 3D Android bot built with Three.js.
 
 `React 19` `TypeScript` `Three.js` `Redux Toolkit` `Framer Motion`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="./assets/logos/bikramgole.png" width="19" height="28" alt="BikramGole favicon" /> [BikramGole](https://github.com/BikramGole/Bikram)
-
-My personal website — a space-themed digital realm with a dynamic theme engine, an interactive mini terminal, and a persona quiz. A true reflection of my hacker spirit.
-
-`Vanilla JS` `CSS` `HTML` `Sitemap` `CI`
 
 </td>
 <td width="50%" valign="top">
@@ -152,7 +152,7 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Fish](https://img.shields.io/badge/Fish-4A90D9?style=for-the-badge&logo=fishshell&logoColor=white)
+![Zsh](https://img.shields.io/badge/Zsh-4A90D9?style=for-the-badge&logo=zsh&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
@@ -250,7 +250,7 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### 💻 About Me
 
-```fish
+```zsh
 neo@Arch:~$ cat about_me.txt
 ```
 I enjoy building **minimal systems** that are simple, efficient, and understandable.
@@ -259,13 +259,13 @@ Most of my work revolves around:
 * **Linux customization** (making it simple & fast)
 * **Small CLI utilities** (automating the mundane)
 * **AI experiments** (building efficient workflows)
-* **Development** (C++, Python, Fish)
+* **Development** (C++, Python, Zsh)
 
 ---
 
 ### 🖥️ System Info
 
-```fish
+```zsh
 neo@Arch:~$ fastfetch --structure OS:WM:Shell:Editor:Languages:Focus
 ```
 
@@ -273,7 +273,7 @@ neo@Arch:~$ fastfetch --structure OS:WM:Shell:Editor:Languages:Focus
 | :--- | :--- |
 | **OS** | Arch Linux |
 | **WM** | Hyprland |
-| **Shell** | Fish |
+| **Shell** | Zsh |
 | **Editor** | Neovim |
 | **Focus** | AI tools, Linux customization, minimal computing |
 
@@ -291,6 +291,7 @@ neo@Arch:~$ fastfetch --structure OS:WM:Shell:Editor:Languages:Focus
 - **Email**: [bikramgole.genius@gmail.com](mailto:bikramgole.genius@gmail.com)
 - **Email**: [er@bikramgole.com.np](mailto:er@bikramgole.com.np)
 - **GitHub**: [BikramGole](https://github.com/BikramGole)
+- **LinkedIn**: [BikramGole](https://www.linkedin.com/in/bikramgole/)
 
 ---
 
