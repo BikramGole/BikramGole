@@ -5,7 +5,8 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Explore_Portfolio-FFFFFF?style=for-the-badge&logo=safari&logoColor=000000)](https://bikramgole.com.np)
-[![LinkedIn](https://img.shields.io/badge/GitHub-111318?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/BikramGole)
+[![GitHub](https://img.shields.io/badge/GitHub-111318?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/BikramGole)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bikramgole/)
 [![Email](https://img.shields.io/badge/Email-111318?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:bikramgole.genius@gmail.com)
 <a href="https://lounge.ai/@bikramgole"><img src="https://lounge.ai/api/badge/bikramgole" alt="Bikram Gole on AI Lounge" height="28"></a>
 
@@ -17,13 +18,7 @@
 
 I build small, fast, and understandable systems — from a Linux system compiled from source to AI-assisted local commerce. Every project is a chance to remove, not add.
 
-<br/>
-
-<img src="./assets/cockpit.svg" width="100%" alt="Animated engineering cockpit with mission, live build status, principles, and technology radar" />
-
-<br/>
-
-<img src="./assets/architecture.svg" width="100%" alt="Animated build pipeline from source to deployed products" />
+**Based in Kathmandu, Nepal · Open to internships, freelance work, and open-source collaboration — [let's talk](mailto:bikramgole.genius@gmail.com).**
 
 <br/>
 
@@ -38,6 +33,8 @@ I build small, fast, and understandable systems — from a Linux system compiled
 ### <img src="./assets/logos/bikramgole.png" width="19" height="28" alt="BikramGole favicon" /> [BikramGole](https://github.com/BikramGole/Bikram)
 
 My personal website — a space-themed digital realm with a dynamic theme engine, an interactive mini terminal, and a persona quiz. A true reflection of my hacker spirit.
+
+[Live](https://bikramgole.com.np)
 
 `Vanilla JS` `CSS` `HTML` `Sitemap` `CI`
 
@@ -55,9 +52,11 @@ AI-powered local e-commerce and CRM platform connecting sellers and customers wi
 <tr>
 <td width="50%" valign="top">
 
-### <img src="./assets/logos/android17.svg" width="28" height="28" alt="Android 17 logo" /> [Android 17](https://github.com/BikramGole/andriod17)
+### <img src="./assets/logos/android17.svg" width="28" height="28" alt="Android 17 logo" /> [Android 17](https://github.com/BikramGole/android17)
 
 Cinematic interactive showcase for Android 17 "Cinnamon Bun" (API 37) — a marketing site with particle effects, a full-featured Android simulator, and a 3D Android bot built with Three.js.
+
+[Demo](https://github.com/user-attachments/assets/a7ecb53c-a1c2-4e44-ab89-f00df031f099)
 
 `React 19` `TypeScript` `Three.js` `Redux Toolkit` `Framer Motion`
 
@@ -68,60 +67,13 @@ Cinematic interactive showcase for Android 17 "Cinnamon Bun" (API 37) — a mark
 
 A real-time collaborative online IDE with shared coding rooms, Monaco editing, multi-file projects, live HTML preview, and Piston-backed code execution.
 
+[Source](https://github.com/BikramGole/SuperCode)
+
 `React` `TypeScript` `Monaco` `Yjs` `Express` `Supabase`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### <img src="./assets/logos/binod-livestock.png" width="28" height="28" alt="Binod Livestock logo" /> [Binod Livestock](https://www.binodgurung.com.np/)
-
-Bilingual farm-direct livestock storefront for Kathmandu with transparent pricing, product detail views, WhatsApp ordering, and wholesale inquiries.
-
-`Next.js` `React` `Vercel` `WhatsApp`
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="./assets/logos/abyssal-oath.svg" width="28" height="28" alt="Abyssal Oath logo" /> [Abyssal Oath](https://abyssal-oath.vercel.app/)
-
-A dark fiction identity site and public archive for the Abyssal-oath collective, built with WebGL, procedural audio, live GitHub data, and a member sanctum.
-
-`Vanilla JS` `Three.js` `Web Audio` `Neon` `Vercel`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="./assets/logos/jillab.png" width="28" height="28" alt="Jillab logo" /> [Jillab](https://www.jillab.com.np/)
-
-Immersive link-in-bio portfolio with a fullscreen video stage, custom playlist player, canvas snow, glowing cursor, and a Postgres-backed view counter. Also at [jillab.vercel.app](https://jillab.vercel.app/).
-
-`HTML` `CSS` `Vanilla JS` `PostgreSQL` `Sentry`
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="./assets/logos/iphone.svg" width="28" height="28" alt="iPhone Engineering Marvel logo" /> [iPhone: The Engineering Marvel](https://work-ios.vercel.app/)
-
-An interactive engineering deep dive through iPhone hardware, using 3D visuals, motion-led storytelling, and detailed component breakdowns. [Source](https://github.com/BikramGole/work-ios).
-
-`React 19` `Three.js` `React Three Fiber` `TypeScript` `Vite`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="./assets/logos/repopulse.png" width="28" height="28" alt="CommitRank logo" /> [CommitRank](https://repopulse-hq.vercel.app/)
-
-Real-time GitHub leaderboard and analytics dashboard ranking classmates by contributions, velocity, stars, and repository impact. [Source](https://github.com/BikramGole/RepoPulse).
-
-`Next.js 16` `TypeScript` `Tailwind` `GitHub GraphQL` `D3`
-
-</td>
 <td width="50%" valign="top">
 
 ### <img src="./assets/logos/ytdaily.svg" width="28" height="28" alt="Ytdaily logo" /> [Ytdaily](https://github.com/BikramGole/Ytdaily)
@@ -131,8 +83,34 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 `Python` `PySide6` `Rich` `yt-dlp` `SponsorBlock`
 
 </td>
+<td width="50%" valign="top">
+
+### <img src="./assets/logos/abyssal-oath.svg" width="28" height="28" alt="Abyssal Oath logo" /> [Abyssal Oath](https://abyssal-oath.vercel.app/)
+
+A dark fiction identity site and public archive for the Abyssal-oath collective, built with WebGL, procedural audio, live GitHub data, and a member sanctum.
+
+[Source](https://github.com/Abyssal-oath/Abyssal) · [Demo](https://github.com/user-attachments/assets/17ab128b-7b0c-4b36-b481-adc1bbb17b17)
+
+`Vanilla JS` `Three.js` `Web Audio` `Neon` `Vercel`
+
+</td>
 </tr>
 </table>
+
+### More projects
+
+- [Binod Livestock](https://www.binodgurung.com.np/) — bilingual farm-direct livestock storefront for Kathmandu.
+- [Jillab](https://www.jillab.com.np/) — immersive link-in-bio portfolio with a custom media player.
+- [iPhone: The Engineering Marvel](https://work-ios.vercel.app/) — interactive iPhone hardware deep dive. [Source](https://github.com/BikramGole/work-ios) · [Demo](https://github.com/user-attachments/assets/878c03e3-23eb-4b44-abaa-978c640b5481)
+- [CommitRank](https://repopulse-hq.vercel.app/) — real-time GitHub leaderboard and analytics dashboard. [Source](https://github.com/BikramGole/RepoPulse)
+
+<br/>
+
+## Now
+
+- Building **KinaHub** — AI-assisted local commerce and CRM.
+- Maintaining **BikramGole**, **Android 17**, and **Ytdaily**.
+- Focused on minimal Linux tooling, C++, and applied AI.
 
 <br/>
 
@@ -165,19 +143,6 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 <br/>
 
-<div align="center">
-
-[![Profile Views](https://komarev.com/ghpvc/?username=BikramGole&style=for-the-badge&color=2997FF&label=PROFILE+VIEWS)](https://github.com/BikramGole)
-[![Followers](https://img.shields.io/github/followers/BikramGole?style=for-the-badge&logo=github&color=8E5CFF&label=FOLLOWERS)](https://github.com/BikramGole?tab=followers)
-[![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FBikramGole&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&logo=github&color=30A7FF&cache=300)](https://github.com/BikramGole?tab=repositories)
-[![Following](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FBikramGole&query=%24.following&label=FOLLOWING&style=for-the-badge&logo=github&color=BF5AF2)](https://github.com/BikramGole?tab=following)
-[![Location](https://img.shields.io/badge/KATHMANDU-111318?style=for-the-badge&logo=googlemaps&logoColor=64D2FF)](https://github.com/BikramGole)
-[![Member Since](https://img.shields.io/badge/GITHUB_SINCE-2024-111318?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/BikramGole)
-
-</div>
-
-<br/>
-
 ---
 
 ### 📊 GitHub Stats
@@ -186,88 +151,9 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 <img src="https://raw.githubusercontent.com/BikramGole/BikramGole/main/github-metrics.svg" />
 </p>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BikramGole&theme=radical" alt="Profile Details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BikramGole&theme=radical" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BikramGole&theme=radical" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BikramGole&theme=radical" alt="Most Commit Language" />
-</div>
-
-<p align="center">
-<a href="https://gitranks.com/profile/BikramGole"><img src="https://gitranks.com/badge/user/BikramGole/profile-card.svg" alt="BikramGole on GitRanks"></a>
-</p>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BikramGole&theme=radical" alt="GitHub Streak" />
-</div>
-
-<br>
-
-<p align="center">
-<a href="https://user-badge.committers.top/nepal/BikramGole"><img src="https://user-badge.committers.top/nepal/BikramGole.svg" alt="committers.top badge" /></a>
-</p>
-
-
-<p align="center">
-<a href="https://wakatime.com/@07f2f83c-a4f8-407e-ac67-6aafb674ebf8"><img src="https://wakatime.com/badge/user/07f2f83c-a4f8-407e-ac67-6aafb674ebf8.svg" alt="Total time coded since May 27 2026" /></a>
-</p>
-
----
-
-### 👷 Check out what I'm currently working on
-
-- [BikramGole/E-Commerce](https://github.com/BikramGole/E-Commerce) - Django e-commerce project with product listings, cart, checkout, user authentication, and order management.
-- [BikramGole/Bikram](https://github.com/BikramGole/Bikram) - Personal website of Bikram Gole — an interactive Cosmic Drift portfolio exploring AI, Linux, code, and creative experiments.
-- [BikramGole/control-center](https://github.com/BikramGole/control-center) - College presentation and companion scripts covering QEMU/KVM virtualization, Windows Control Panel, and GNOME Settings.
-- [BikramGole/wallpapers](https://github.com/BikramGole/wallpapers) - Curated collection of minimal, distraction-free wallpapers for Hyprland and tiling window managers.
-- [BikramGole/ojt10-2](https://github.com/BikramGole/ojt10-2) - Introductory Django coursework project with a home app and SQLite database.
-
-### 🌱 My latest projects
-
-- [BikramGole/Alyabrowser](https://github.com/BikramGole/Alyabrowser) - AI-powered, voice-controlled Android browser built on GeckoView for tablets, foldables, Chromebooks, and desktop-class displays.
-- [BikramGole/rice](https://github.com/BikramGole/rice) - Personal Hyprland desktop environment and status bar configuration built with Quickshell.
-- [BikramGole/RepoPulse](https://github.com/BikramGole/RepoPulse) - GitHub leaderboard and developer analytics dashboard for classmates and peer networks, powered by real-time GitHub GraphQL data.
-- [BikramGole/snapcode](https://github.com/BikramGole/snapcode) - Firefox and Chrome extension that captures any web element as Markdown, HTML/CSS, selectors, and a cropped screenshot.
-- [BikramGole/annote](https://github.com/BikramGole/annote) - Mirror of the DevXtechnic/annote GitLab repository.
-
-### 🔨 My recent Pull Requests
-
-- [Add localhost web version of Insight8x8](https://github.com/SuenoOcho/Insight8x8/pull/1) on [SuenoOcho/Insight8x8](https://github.com/SuenoOcho/Insight8x8)
-- [Fix simulator icon ratios and status bar visibility](https://github.com/BikramGole/android17/pull/1) on [BikramGole/android17](https://github.com/BikramGole/android17)
-- [docs: update README with hosted site status warning](https://github.com/roshanwastaken/OJT/pull/1) on [roshanwastaken/OJT](https://github.com/roshanwastaken/OJT)
-- [Swap demo/walkthrough sections in README](https://github.com/BikramGole/KinaHub/pull/72) on [BikramGole/KinaHub](https://github.com/BikramGole/KinaHub)
-- [fix: use dynamic PROJECT_SLUG in sentry-event-checker](https://github.com/BikramGole/KinaHub/pull/71) on [BikramGole/KinaHub](https://github.com/BikramGole/KinaHub)
-
-### ⭐ Recent Stars
-
-- [jeevannar16-web/Fitness-Hub](https://github.com/jeevannar16-web/Fitness-Hub) - &#34;Fitness-Hub - Django Fitness Platform&#34;
-- [jeevannar16-web/OS-installation](https://github.com/jeevannar16-web/OS-installation) - Interactive OS installation simulator — practice installing Ubuntu, Windows &amp; more before doing it for real.
-- [jeevannar16-web/arch-hyprland-dotfiles](https://github.com/jeevannar16-web/arch-hyprland-dotfiles) - My personal Arch Linux &#43; Hyprland dotfiles, based on end-4/dots-hyprland
-- [jeevannar16-web/Shipping-Site](https://github.com/jeevannar16-web/Shipping-Site) - United Carriers — global freight forwarding &amp; logistics site. React &#43; Vite &#43; Tailwind v4 &#43; Three.js (R3F) &#43; GSAP &#43; Lenis. Interactive 3D globe, tracking simulator, freight estimator.
-- [jeevannar16-web/Assignments](https://github.com/jeevannar16-web/Assignments) - All the work done in class and the work done from home 
-
----
-
-### 💻 About Me
-
-```zsh
-neo@Arch:~$ cat about_me.txt
-```
-I enjoy building **minimal systems** that are simple, efficient, and understandable.
-
-Most of my work revolves around:
-* **Linux customization** (making it simple & fast)
-* **Small CLI utilities** (automating the mundane)
-* **AI experiments** (building efficient workflows)
-* **Development** (C++, Python, Zsh)
-
 ---
 
 ### 🖥️ System Info
-
-```zsh
-neo@Arch:~$ fastfetch --structure OS:WM:Shell:Editor:Languages:Focus
-```
 
 | Component | Detail |
 | :--- | :--- |
@@ -292,9 +178,3 @@ neo@Arch:~$ fastfetch --structure OS:WM:Shell:Editor:Languages:Focus
 - **Email**: [er@bikramgole.com.np](mailto:er@bikramgole.com.np)
 - **GitHub**: [BikramGole](https://github.com/BikramGole)
 - **LinkedIn**: [BikramGole](https://www.linkedin.com/in/bikramgole/)
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=BikramGole&color=blue&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
