@@ -240,11 +240,11 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 ### ⭐ Recent Stars
 
-- [BikramGole/Cineva](https://github.com/BikramGole/Cineva) - Bilingual Django entertainment discovery and cinema-ticket MVP for English and Nepali audiences.
-- [BikramGole/Karmic](https://github.com/BikramGole/Karmic) - Private project repository for Karmic.
-- [BikramGole/Scripts](https://github.com/BikramGole/Scripts) - Personal Arch Linux utility scripts for audio, display, phone sync, media, and system automation.
-- [BikramGole/RepCue](https://github.com/BikramGole/RepCue) - Automatic timer-driven workout coach with spoken rep counting, built with React and TypeScript.
-- [BikramGole/classmate](https://github.com/BikramGole/classmate) - Private reference collection of classmate photos and a tier list.
+- [jeevannar16-web/Fitness-Hub](https://github.com/jeevannar16-web/Fitness-Hub) - &#34;Fitness-Hub - Django Fitness Platform&#34;
+- [jeevannar16-web/OS-installation](https://github.com/jeevannar16-web/OS-installation) - Interactive OS installation simulator — practice installing Ubuntu, Windows &amp; more before doing it for real.
+- [jeevannar16-web/arch-hyprland-dotfiles](https://github.com/jeevannar16-web/arch-hyprland-dotfiles) - My personal Arch Linux &#43; Hyprland dotfiles, based on end-4/dots-hyprland
+- [jeevannar16-web/Shipping-Site](https://github.com/jeevannar16-web/Shipping-Site) - United Carriers — global freight forwarding &amp; logistics site. React &#43; Vite &#43; Tailwind v4 &#43; Three.js (R3F) &#43; GSAP &#43; Lenis. Interactive 3D globe, tracking simulator, freight estimator.
+- [jeevannar16-web/Assignments](https://github.com/jeevannar16-web/Assignments) - All the work done in class and the work done from home 
 
 ---
 
