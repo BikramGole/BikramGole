@@ -297,15 +297,3 @@ neo@Arch:~$ fastfetch --structure OS:WM:Shell:Editor:Languages:Focus
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=BikramGole&color=blue&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
-
----
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=BikramGole%2FBikramGole&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=BikramGole/BikramGole&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=BikramGole/BikramGole&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=BikramGole/BikramGole&type=date&legend=top-left" />
- </picture>
-</a>
