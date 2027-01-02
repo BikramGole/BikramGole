@@ -219,7 +219,7 @@ High-performance media automation engine with a Rich TUI, PySide6 desktop app, S
 
 - [BikramGole/E-Commerce](https://github.com/BikramGole/E-Commerce) - Django e-commerce project with product listings, cart, checkout, user authentication, and order management.
 - [BikramGole/Bikram](https://github.com/BikramGole/Bikram) - Personal website of Bikram Gole — an interactive Cosmic Drift portfolio exploring AI, Linux, code, and creative experiments.
-- [BikramGole/control-center](https://github.com/BikramGole/control-center) - College presentation and companion scripts covering QEMU/KVM virtualization, Windows Control Panel, and GNOME Settings.
+- [BikramGole/hyprland-cava-underlay](https://github.com/BikramGole/hyprland-cava-underlay) - A Hyprland setup that embeds Cava as a transparent, audio-reactive underlay behind windows—because having music bars behind everything is cooler than being productive.
 - [BikramGole/wallpapers](https://github.com/BikramGole/wallpapers) - Curated collection of minimal, distraction-free wallpapers for Hyprland and tiling window managers.
 - [BikramGole/ojt10-2](https://github.com/BikramGole/ojt10-2) - Introductory Django coursework project with a home app and SQLite database.
 
